@@ -1,0 +1,48 @@
+[
+  {
+    "id": "U9382A",
+    "username": "jej3zin",
+    "avatar": "/public/asset/Images/Avatar.png",
+    "location": "🇧🇷 | Brazil",
+    "bio": "Gamer e criador de conteúdo.",
+    "level": 20,
+    "status": "On-line",
+    "friends": 87,
+    "games": 25,
+    "guides": 3,
+    "art": 5,
+    "reviews": [
+      {
+        "title": "Elden Ring",
+        "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202110/2000/YMUoJUYNX0xWk6eTKuZLr5Iw.jpg?w=5000&thumb=false",
+        "text": "Um dos melhores jogos da geração.",
+        "rating": 10
+      },
+      {
+        "title": "Cyberpunk 2077",
+        "cover": "https://i.playground.ru/e/7JROyjrElOcW0nuM1cZDBA.jpeg",
+        "text": "Depois dos patches, ficou top.",
+        "rating": 8
+      }
+    ]
+  },
+  {
+    "id": "u02",
+    "username": "lucasdev",
+    "avatar": "/public/asset/Images/avatar2.png",
+    "bio": "Sou o Lucas, dev frontend.",
+    "level": 7,
+    "status": "Offline",
+    "friends": 50,
+    "games": 12,
+    "guides": 1,
+    "art": 2,
+    "reviews": [
+      {
+        "title": "God of War",
+        "text": "História insana!",
+        "rating": 9
+      }
+    ]
+  }
+]

@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="/public/asset/Images/Logo_DarkDragon.png" />
+    <title>Welcome to Dark Dragon</title>
+    <!-- Styles -->
+    <link rel="stylesheet" href="/public/src/index.css" />
+    <link rel="stylesheet" href="/public/src/header/head.css" />
+    <link rel="stylesheet" href="/public/src/footer/foot.css" />
+    <link rel="stylesheet" href="/public/src/app.css" />
+
+    <!-- Scripts -->
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+  </head>
+  <body>
+    <div id="preloader" class="preloader">
+      <span class="loader"></span>
+    </div>
+
+    <div id="content">
+      <header class="head">
+        <a href="/index.html" class="logotipo">
+          <img
+            src="/public/asset/Images/Logotipo-Darkdragon.png"
+            alt="Logotipo Dark Dragon"
+          />
+        </a>
+
+        <nav class="menuHead">
+          <ul class="menuHead-ul">
+            <li class="menuHead-li">
+              <a class="menuHead-a" href="/index.html">Loja</a>
+              <ul class="dropMenuHead">
+                <li><a href="/index.html">Inicio</a></li>
+                <li><a href="">Novidade</a></li>
+                <li><a href="">Produto</a></li>
+                <li><a href="">Lista de desejo</a></li>
+                <li><a href="">Status</a></li>
+                <li><a href="">Sobre</a></li>
+              </ul>
+            </li>
+            <li class="menuHead-li">
+              <a class="menuHead-a" href="/public/pages/community/community.html">Comunidade</a>
+              <ul class="dropMenuHead">
+                <li><a href="">Discussão</a></li>
+                <li><a href="">Fórum</a></li>
+                <li><a href="">Eventos</a></li>
+                <li><a href="">Ranking</a></li>
+                <li><a href="">Workshop</a></li>
+                <li><a href="">Mercado</a></li>
+              </ul>
+            </li>
+            <li><a class="menuHead-a menuActive" href="/public/pages/chat.html">Chat</a></li>
+          </ul>
+        </nav>
+
+        <div class="box-right">
+          <a href="" class="downloadToggle"
+            ><ion-icon name="download"></ion-icon>Instale Dragon!</a
+          >
+
+          <button id="InboxToggle" class="inbox" title="Inbox">
+            <ion-icon name="mail"></ion-icon>
+          </button>
+
+          <div class="userMenu">
+            <div class="userToggle">
+              <span>jej3zin</span>
+              <ion-icon name="chevron-down-outline"></ion-icon>
+            </div>
+            <ul class="userDropdown">
+              <li><a href="/public/pages/profile.html">Meu perfil</a></li>
+              <li><a href="">Detalhes da conta: <span class="blue">jej3zin</span></a></li>
+              <li class="setLang">Alterar idioma</li>
+              <li class="danger">Finalizar sessão...</li>
+            </ul>
+          </div>
+
+          <a id="profileToggle" class="toggleProfile" href="/public/pages/profile.html" title="Perfil">
+            <img src="/public/asset/Images/Avatar.png" alt="Avatar" />
+          </a>
+        </div>
+      </header>
+
+      <main class="main">
+        <nav class="menuMain">
+          <ul class="menuMain-ul">
+            <li>
+              <a class="menuMain-a boxAvatar" href="">
+                <img src="/public/asset/Images/Avatar.png" alt="" />
+                Your
+              </a>
+            </li>
+            <li>
+              <a class="menuMain-a wishlist" href="">
+                <ion-icon name="list"></ion-icon><span>(0)</span>
+              </a>
+            </li>
+            <li>
+              <a class="menuMain-a cartlist" href="">
+                <ion-icon name="cart"></ion-icon><span>(0)</span>
+              </a>
+            </li>
+            <li class="search-wrapper">
+              <ion-icon name="search"></ion-icon>
+              <input type="search" placeholder="Buscar..." />
+
+              <button
+                class="clear-btn"
+                onclick="document.getElementById('searchInput').value = ''"
+              >
+                <ion-icon name="close-circle"></ion-icon>
+              </button>
+            </li>
+            <li><a class="menuMain-a" href="">News</a></li>
+            <li><a class="menuMain-a" href="">Categoria</a></li>
+            <li><a class="menuMain-a" href="">Labs</a></li>
+          </ul>
+        </nav>
+
+        <section class="sideMenu">
+          <article class="TopPlayers">
+            <h3>Top Players</h3>
+            <li class="player-li">
+              <img
+                src="https://yt3.googleusercontent.com/ytc/AIdro_kIPicNFUQXdiY_i79uy6L_oXIRbtzZ8BiB_5pUv-oQDXQt=s900-c-k-c0x00ffffff-no-rj"
+                alt="Player 1"
+              />
+              <span class="username">PlayerOne</span>
+              <span class="status online">●</span>
+            </li>
+            <li class="player-li">
+              <img
+                src="https://yt3.ggpht.com/a/AATXAJzrJjnXCUEtMOQUWRmxDNKWt4U_uBgOqunRIA=s900-c-k-c0xffffffff-no-rj-mo"
+                alt="Player 2"
+              />
+              <span class="username">EliteGamer</span>
+              <span class="status offline">●</span>
+            </li>
+
+            <li>
+              <img
+                src="https://i.ytimg.com/vi/cO_t4o3fo4w/maxresdefault.jpg"
+                alt="Player 2"
+              />
+              <span class="username">Bob Strog</span>
+              <span class="status online">●</span>
+            </li>
+          </article>
+
+          <article class="friendList">
+            <h3>Amigos</h3>
+            <li class="player-li">
+              <img
+                src="https://yandex-images.clstorage.net/9hiyC7366/c52151nZ/WaFVYpuDHdfaEByRVsHQ6mPxt07SWIMPzLXPSNvVHxuOFTEgMVzxBUBntkAsBe0kIMe_CWA-sqK0Z3EdA75IeOqVdRedZq-GztRIcIbVoEnRN0TM4UowfNonvfgPNY8Km0BBAcEfNgQXIhKVi_cNt-EjrYqjeaEi5SaAzQGtydiJ8ucFDnVtRqlSHZF0dbKKAKW3nuEr8e44xDxJjUcdmtu2QHPy3JZi5nGhtdmFjyQhI1-4wpoQwuRWwW3CrKnIOADmtE8HHSXbMU4x5JYgSUCVdrxQ6BNsqPRPKV92P3noljBRk373QARA06RZVc_1cMDv2UK7swKHF3PdMQzpK1uh1KWdpN0Vi0HcwFa1swkwBcfMsIojHigV_Fu91aw66_STo0Ov9tIEkZHlW1UfNPDynwkhKECRFHbyDIL-OcprwfdFzSf_p7kBvqHlZeLrMiW0bvM6Uv95Vi2oP8WPWtinMFNh7VTg9LEzNyiUHzbx0G_JE1uR0vZ2kJ-znnrYiELWxq50b9aJIUwD9vci-wPmFIxASCMPOsXNSf2XnatLZsOwYx2msPaAI6eaVW5VgQJ8WJFKUuL3BHDtsA_5CAii9vZ-JQ0luTN9gxTWolrRRxQ8Aggy_Iv3fiu_ZX_aSkYxwdNcpGCncxFmKNa9pUPTrtlSKSCA90VhPTGNWZtaENVFnfWfZkiBneFHx0ALEaY2_LCYEl1q5r35DVb8CUo2cBAB7ZTAxQBThwiXfATBUB3JEyiz4idUko9Af9mIqeFk1e0lbLYJIYwTJreAyuCVZb2x2ADfeARuCMxH3Ajp1tFjU21l0QfyI6a59n8kE6DsSCM5gYN0BDHt45wJ23pRRxR_x5zVq0PdATXHw0qAptZMQiqT7Wh3fZkdNXzZydbTEbOONyM3chClemSM5TOTTAmwCaPhdOTx7QDt-Ti4IjR1f9VdFvkxzKP0xiB7AKdlX1JaQQ7qpzxLLVZ_c"
+                alt="Amigo 1"
+              />
+              <span class="username">FpsKing</span>
+              <span class="status online">●</span>
+            </li class="player-li">
+            <li>
+              <img
+                src="https://filepicker-images.genius.com/ugiz73hp0fr"
+                alt="Amigo 2"
+              />
+              <span class="username">PixelQueen</span>
+              <span class="status offline">●</span>
+            </li>
+          </article>
+
+          <article class="sM-Mark">
+            <h3>Marcadores</h3>
+            <li class="sM-Mark_li"><a href="">Solo</a></li>
+            <li class="sM-Mark_li"><a href="">PvP</a></li>
+            <li class="sM-Mark_li"><a href="">Battle Royale</a></li>
+            <li class="sM-Mark_li"><a href="">Espaço</a></li>
+            <li class="sM-Mark_li"><a href="">Zumbies</a></li>
+          </article>
+
+          <article class="generos">
+            <h4>Principais (Core)</h4>
+            <li><a href="">Ação</a></li>
+            <li><a href="">Aventura</a></li>
+            <li><a href="">RPG (Role-Playing Game)</a></li>
+            <li><a href="">Estratégia</a></li>
+            <li><a href="">Simulação</a></li>
+            <li><a href="">Esportes</a></li>
+            <li><a href="">Corrida</a></li>
+            <li><a href="">Tiro (FPS/TPS)</a></li>
+            <li><a href="">Luta</a></li>
+            <li><a href="">Plataforma</a></li>
+            <li><a href="">Puzzle (Quebra-cabeça)</a></li>
+            <li><a href="">Mundo Aberto</a></li>
+            <li><a href="">Sandbox</a></li>
+
+            <h4>Multiplayer</h4>
+            <li><a href="">Multiplayer Online</a></li>
+            <li><a href="">Co-op (Cooperativo)</a></li>
+            <li><a href="">PvP (Player VS Player)</a></li>
+            <li><a href="">PvE (Player VS Ambiente)</a></li>
+            <li><a href="">MMO (Massively Multiplayer Online)</a></li>
+            <li><a href="">Battle Royale</a></li>
+            <li><a href="">MOBA (Ex: League of Legends)</a></li>
+
+            <h4>Narrativos & Criativos</h4>
+            <li><a href="">Visual Novel</a></li>
+            <li><a href="">Point and Click</a></li>
+            <li><a href="">Interativo</a></li>
+            <li><a href="">Metroivania</a></li>
+            <li><a href="">Roguelike/Roguelite</a></li>
+            <li><a href="">Builder (Ex: Cities: Skylines)</a></li>
+            <li><a href="">Tycoon/Gestão</a></li>
+
+            <h4>Retro/Indie/Estilo</h4>
+            <li><a href="">Pixel Art</a></li>
+            <li><a href="">2D</a></li>
+            <li><a href="">3D</a></li>
+            <li><a href="">Indie</a></li>
+            <li><a href="">Arcade</a></li>
+            <li><a href="">Stealth (Furtivo)</a></li>
+            <li><a href="">Hack and Slach</a></li>
+            <li><a href="">Soulslike</a></li>
+            <li><a href="">Beat em up</a></li>
+
+            <h4>Temático/ Ambientais</h4>
+            <li><a href="">Terror/Horror</a></li>
+            <li><a href="">Sobrevivênia</a></li>
+            <li><a href="">Sci-Fi (Ficção Científica)</a></li>
+            <li><a href="">Fantasia</a></li>
+            <li><a href="">Pós-Apocalíptico</a></li>
+            <li><a href="">Cyberpunk</a></li>
+            <li><a href="">Medieval</a></li>
+            <li><a href="">Histórico</a></li>
+            <li><a href="">Militar</a></li>
+            <li><a href="">Espacial</a></li>
+
+            <h4>Subgêneros RPG/Simulação</h4>
+            <li><a href="">JRPG</a></li>
+            <li><a href="">CRPG</a></li>
+            <li><a href="">ARPG (RPG de Ação)</a></li>
+            <li><a href="">Card Game (Ex: Hearthstone)</a></li>
+            <li><a href="">Gacha</a></li>
+            <li><a href="">Dating Sim</a></li>
+            <li><a href="">Farming (Fazendinha)</a></li>
+            <li><a href="">Life Sim</a></li>
+
+            <h4>Plataformas Específicas</h4>
+            <li><a href="">Mobile</a></li>
+            <li><a href="">Console</a></li>
+            <li><a href="">PC</a></li>
+            <li><a href="">VR (Realidade Virtual)</a></li>
+            <li><a href="">AR (Realidade Aumentada)</a></li>
+            <li><a href="">Cloud Gaming</a></li>
+          </article>
+        </section>
+
+        <article class="mainContent">
+          <h2 class="Space-h2">Destaques e recomendados</h2>
+          <section class="highlightSection">
+            <div class="highlightCenter">
+              <div class="highlightMain">
+                <img
+                  src=""
+                  alt="Destaque do jogo"
+                  class="mainBanner fade"
+                />
+              </div>
+              <div class="highlightInfo">
+                <h2 class="gameTitle"></h2>
+
+                <div class="thumbGallery">
+                </div>
+
+                <p class="tagline">
+                  <span class="tag-recommend">Recomendado</span> por jogar jogos
+                  com os marcadores:
+                </p>
+
+                <div class="highlighttags">
+                </div>
+
+                <p class="priceLabel"> Gratuito para jogar</p>
+              </div>
+            </div>
+            <div class="carouselDots">
+              <span class="dot active"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+            </div>
+          </section>
+
+          <h2 class="Space-h2">Baseado nos seus jogos!</h2>
+          <section id="basedGames" class="basedGames">
+            <!-- <div class="basedG-Slide">
+              <div class="gameCard">
+                <img src="https://i.ytimg.com/vi/QwUk2VSnNOI/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AHUBoAC4AOKAgwIABABGGUgWihQMA8=&rs=AOn4CLBvM-b9n2rgG4BdTxi8v7aIN7vkuQ" alt="Combat Master" />
+                <span class="tag free">Gratuito para jogar</span>
+              </div>
+
+              <div class="gameCard">
+                <img src="https://i.ytimg.com/vi/sp7WCaMosZA/maxresdefault.jpg" alt="Digging a Hole" />
+                <span class="tag price">R$ 16,99</span>
+              </div>
+
+              <div class="gameCard">
+                <img src="https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1xPnSt.img?w=1800&h=900&m=4&q=79" alt="Supermarket Together" />
+                <span class="tag free">Gratuito</span>
+              </div>
+
+              <div class="gameCard">
+                <img src="https://play-lh.googleusercontent.com/PnXbaw1LnqKURRv_KuTP2xnCKZlYD2vtXvPBFBiK1x1_8Sfa3vBVDN-Oo2xT9T1Atw=w1052-h592" alt="Dawnlands" />
+                <span class="tag free">Gratuito para jogar</span>
+              </div>
+            </div>
+            <div class="BtnArrows">
+              <div class="BtnLeftArrow">
+                <ion-icon name="chevron-back"></ion-icon>
+              </div>
+              <div class="btnRightArrow">
+                <ion-icon name="chevron-forward"></ion-icon>
+              </div>
+            </div>
+            <div class="basedDots">
+              <div class="based-Dot based-DotActive"></div>
+              <div class="based-Dot"></div>
+              <div class="based-Dot"></div>
+            </div> -->
+          </section>
+
+          <section class="Censorship">
+            <p>We are against censorship!</p>
+          </section>
+
+          <h2 class="Space-h2">Explore por categoria</h2>
+          <section class="categSection">
+            <div class="categBox">
+              <div class="categCard">
+                <img src="/public/asset/Images/Bg-Games.webp" alt="Image" />
+                <p>Mundo Aberto</p>
+              </div>
+              <div class="categCard">
+                <img src="/public/asset/Images/Bg-Games.webp" alt="Image" />
+                <p>Simulação</p>
+              </div>
+              <div class="categCard">
+                <img src="/public/asset/Images/Bg-Games.webp" alt="Image" />
+                <p>Terror</p>
+              </div>
+              <div class="categCard">
+                <img src="/public/asset/Images/Bg-Games.webp" alt="Image" />
+                <p>Corrida</p>
+              </div>
+            </div>
+          </section>
+
+          <h2 class="Space-h2">Desenvolvedores e distribuidoras</h2>
+          <section class="SquadSection">
+            <div class="squadSection">
+              <div class="squadCard">
+                <img
+                  src="https://images.ctfassets.net/rporu91m20dc/1MtF1Iddhi4imlkM35kwwJ/6e5a80db195809637627cf6855f4a915/Bethesda_LargeHero_Action.png?fm=jpg&q=70"
+                  alt="Image"
+                />
+                <p>Bethesda</p>
+              </div>
+
+              <div class="squadCard">
+                <img
+                  src="https://yt3.googleusercontent.com/chTH5atWom76FAaIyFqywxyoeTt1IDQbUL5AroUzFsRFRJ_aeeSiepciOevssuvO_7f2rvdv7A=s900-c-k-c0x00ffffff-no-rj"
+                  alt="Image"
+                />
+                <p>Bandai Namco Entertainment</p>
+              </div>
+
+              <div class="squadCard">
+                <img
+                  src="https://avatars.mds.yandex.net/get-mpic/5231998/2a000001955cc3030e1d063b1e47909c81e1/orig"
+                  alt="Image"
+                />
+                <p>Electronic Arts</p>
+              </div>
+
+              <div class="squadCard">
+                <img
+                  src="https://i.ytimg.com/vi/qEM292GrQbI/maxresdefault.jpg"
+                  alt="Image"
+                />
+                <p>Xbox Game Studios</p>
+              </div>
+
+              <div class="squadCard">
+                <img
+                  src="https://www.gamekings.tv/wp-content/uploads/GTA-6-8.jpg"
+                  alt="Image"
+                />
+                <p>Rockstar Games</p>
+              </div>
+
+              <div class="squadCard">
+                <img
+                  src="https://assetsio.gnwcdn.com/Gameloft.webp?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+                  alt="Image"
+                />
+                <p>Gameloft</p>
+              </div>
+            </div>
+          </section>
+
+          <h2 class="Space-h2">Navegue com Dragon</h2>
+          <section class="buttonSection">
+            <a href="" class="homePageButton">Lançamentos</a>
+            <a href="" class="homePageButton">Ofertas</a>
+            <a href="" class="homePageButton">Jogos Gratis</a>
+            <a href="" class="homePageButton">Marcadores</a>
+            <a href="" class="homePageButton">Wishlist</a>
+            <a href="" class="homePageButton">Novos</a>
+          </section>
+
+          <h2 class="Space-h2">Recomendações da comunidade</h2>
+          <section id="recomendSetion" class="recomendSetion">
+            <div class="recomendSetionCenter">
+            </div>
+
+            <div class="recomendDots">
+              <!-- <div class="recomd-Dot recomendDotsActive"></div>
+              <div class="recomd-Dot"></div>
+              <div class="recomd-Dot"></div>
+              <div class="recomd-Dot"></div>
+              <div class="recomd-Dot"></div> -->
+            </div>
+          </section>
+
+          <div id="reviewModal" class="reviewModal hidden" aria-hidden="true">
+            <div class="reviewModalOverlay"></div>
+            <div class="reviewModalContent" role="dialog" aria-modal="true">
+              <button class="modalCloseBtn" aria-label="Fechar modal"><ion-icon name="close"></ion-icon></button>
+              <div class="modalReviewBody">
+              </div>
+            </div>
+          </div>
+
+          <h2 class="Space-h2">Mais!</h2>
+          <nav class="tabsNav">
+            <button class="tab active">Novidades populares</button>
+            <button class="tab">Mais vendidos</button>
+            <button class="tab">Mais aguardados</button>
+            <button class="tab">Ofertas</button>
+            <button class="tab">Gratuitos populares</button>
+          </nav>
+
+          <section class="popularSection">
+            <div class="popularList">
+            </div>
+
+            <!-- Lado direito com destaque -->
+            <aside class="gameHighlight">
+            <h3>Gatekeeper</h3>
+            <p class="rating">Análises de usuários: <span>Muito positivas</span> (1.554)</p>
+        
+            <div class="tags">
+            </div>
+
+            <div class="screenshots">
+              <img src="https://i.playground.ru/i/screenshot/229018/gatekeeper.jpg" alt="Screenshot 1" />
+              <img src="https://media.moddb.com/images/games/1/80/79577/ss_4ac5201bd74d661c5b00074d5f73144e9.jpg" alt="Screenshot 2" />
+              <img src="https://www.gamegrin.com/assets/games/gatekeeper-eclipse/screenshots/gatekeeper-eclipse-screenshot-4.jpg" alt="Screenshot 3" />
+              <img src="https://images.stopgame.ru/screenshots/31784/gatekeeper-3.jpg" alt="Screenshot 4" />
+            </div>
+            </aside>
+          </section>
+
+        </article>
+      </main>
+
+      <footer class="dragonFooter">
+        <div class="footerTop">
+          <a href="/index.html" class="footerLogo">
+            <img src="/public/asset/Images/Logotipo-Darkdragon.png" alt="Dark Dragon Logo" />
+          </a>
+
+          <div class="footerLinks">
+            <div>
+              <h4>Plataforma</h4>
+              <ul>
+                <li><a href="/index.html">Loja</a></li>
+                <li><a href="/public/pages/community/community.html">Comunidade</a></li>
+                <li><a href="/public/pages/chat.html">Chat</a></li>
+                <li><a href="#">Labs</a></li>
+              </ul>
+            </div>
+            <div>
+              <h4>Suporte</h4>
+              <ul>
+                <li><a href="#">Central de ajuda</a></li>
+                <li><a href="#">Status do servidor</a></li>
+                <li><a href="#">Reportar problema</a></li>
+              </ul>
+            </div>
+
+            <div>
+              <h4>Empresa</h4>
+              <ul>
+                <li><a href="#">Sobre</a></li>
+                <li><a href="#">Carreiras</a></li>
+                <li><a href="#">Termos de uso</a></li>
+                <li><a href="#">Privacidade</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="footerBottom">
+          <div class="footerSocials">
+            <a href="#"><ion-icon name="logo-discord"></ion-icon></a>
+            <a href="#"><ion-icon name="logo-twitter"></ion-icon></a>
+            <a href="#"><ion-icon name="logo-youtube"></ion-icon></a>
+            <a href="#"><ion-icon name="logo-twitch"></ion-icon></a>
+          </div>
+
+          <p>&copy; 2025 DARK DRAGON. Todos os direitos reservados.</p>
+        </div>
+      </footer>
+
+    </div>
+    <script type="module" src="/public/src/Modal.js"></script>
+    <script type="module" src="/public/src/app.js"></script>
+    <script src="/public/src/index.js"></script>
+  </body>
+</html>

@@ -1,0 +1,203 @@
+.head {
+  height: 10vh;
+  padding: 0 12rem;
+  display: flex;
+  align-items: center;
+  border-bottom: var(--border-01);
+}
+/* logo */
+.logotipo {
+  height: 80%;
+  & img {
+    height: 100%;
+  }
+}
+/* nav */
+.menuHead {
+  margin-left: 2.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+.menuHead-ul {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+.menuHead-li {
+  padding: 0.5rem 0;
+  position: relative;
+}
+.menuHead-a {
+  font-weight: 600;
+  text-decoration: none;
+  color: var(--col-01);
+}
+.menuActive {
+  text-decoration: underline;
+  color: var(--col-03);
+}
+.dropMenuHead {
+  min-width: 150px;
+  list-style: none;
+  display: none;
+  flex-direction: column;
+  position: absolute;
+  top: 2.25rem;
+  left: -1rem;
+  z-index: 12;
+  border: var(--border-01);
+  background: var(--bg-02);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+  animation: dropdownfade 0.3s ease;
+  & a {
+    padding: 0.25rem 1rem;
+    text-decoration: none;
+    color: var(--col-01);
+    display: block;
+    &:hover {
+      background: var(--col-03);
+    }
+  }
+}
+.menuHead li:hover > .dropMenuHead {
+  display: flex;
+}
+@keyframes dropdownfade {
+  0% {
+    opacity: 0;
+    transform: translateY(-10px) scale(0.98);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+/* Box right */
+.box-right {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+/* Download */
+.downloadToggle {
+  height: min-content;
+  padding: 0.25rem 0.5rem;
+  text-decoration: none;
+  color: var(--col-01);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  border-radius: 0.5rem;
+  background: var(--bg-02);
+  &:hover {
+    background: var(--bg-03);
+  }
+}
+/* Notfi */
+.inbox {
+  height: min-content;
+  padding: 0.5rem;
+  color: var(--col-01);
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: none;
+  border-radius: 0.5rem;
+  background: var(--bg-02);
+  & ion-icon {
+    font-size: 1.25rem;
+  }
+  &:hover {
+    background: var(--bg-03);
+  }
+}
+/* Name game */
+.userMenu {
+  position: relative;
+  display: inline-block;
+  font-size: 0.9rem;
+}
+.userToggle {
+  padding: 0.4rem 0.6rem;
+  color: var(--col-01);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: var(--bg-02);
+  border-radius: 0.5rem;
+}
+.userDropdown {
+  width: 220px;
+  padding: 0.5rem 0;
+  list-style: none;
+  display: none;
+  flex-direction: column;
+  position: absolute;
+  top: 105%;
+  right: 0;
+  z-index: 100;
+  background: rgba(30, 30, 30, 0.95);
+  border-radius: 0.5rem;
+  box-shadow: 0 0 0 1px var(--bg-03);
+  & li {
+    display: flex;
+  }
+
+  & a {
+    width: 100%;
+    padding: 0.5rem 1rem;
+    text-decoration: none;
+    color: var(--col-01);
+    transition: background 0.2s;
+    cursor: pointer;
+  }
+}
+.userMenu:hover .userDropdown {
+  display: flex;
+}
+
+.userDropdown li:hover {
+  background: var(--bg-03);
+}
+.userDropdown .blue {
+  color: var(--col-03);
+}
+.userDropdown .setLang {
+  padding: 0.5rem 1rem;
+  color: var(--col-01);
+  transition: background 0.2s;
+  cursor: pointer;
+}
+.userDropdown .danger {
+  padding: 0.5rem 1rem;
+  color: var(--col-red);
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+/* .nameGame {
+  color: var(--col-01);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  &:hover {
+    color: var(--col-03);
+  }
+} */
+/* profile & dropdown */
+.toggleProfile {
+  display: flex;
+  align-items: center;
+  & img {
+    height: 2.5rem;
+    width: 2.5rem;
+    border-radius: 0.25rem;
+    border: 2px solid var(--col-03);
+  }
+}

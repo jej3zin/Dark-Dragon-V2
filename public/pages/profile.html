@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="/public/asset/Images/Logo_DarkDragon.png" />
+    <title>jej3zin | Dark Dragon</title>
+    <!-- Styles -->
+    <link rel="stylesheet" href="/public/src/index.css" />
+    <link rel="stylesheet" href="/public/src/header/head.css" />
+    <link rel="stylesheet" href="/public/src/footer/foot.css" />
+    <link rel="stylesheet" href="/public/src/app.css" />
+    <link rel="stylesheet" href="/public/src/profile.css" />
+
+    <!-- Scripts -->
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+  </head>
+  <body>
+    <div id="preloader" class="preloader">
+      <span class="loader"></span>
+    </div>
+
+    <header class="head">
+      <a href="/index.html" class="logotipo">
+        <img
+          src="/public/asset/Images/Logotipo-Darkdragon.png"
+          alt="Logotipo Dark Dragon"
+        />
+      </a>
+
+      <nav class="menuHead">
+        <ul class="menuHead-ul">
+          <li class="menuHead-li">
+            <a class="menuHead-a" href="/index.html">Loja</a>
+            <ul class="dropMenuHead">
+              <li><a href="/index.html">Inicio</a></li>
+              <li><a href="">Novidade</a></li>
+              <li><a href="">Produto</a></li>
+              <li><a href="">Lista de desejo</a></li>
+              <li><a href="">Status</a></li>
+              <li><a href="">Sobre</a></li>
+            </ul>
+          </li>
+          <li class="menuHead-li">
+            <a class="menuHead-a" href="/public/pages/community/community.html"
+              >Comunidade</a
+            >
+            <ul class="dropMenuHead">
+              <li><a href="">Discussão</a></li>
+              <li><a href="">Fórum</a></li>
+              <li><a href="">Eventos</a></li>
+              <li><a href="">Ranking</a></li>
+              <li><a href="">Workshop</a></li>
+              <li><a href="">Mercado</a></li>
+            </ul>
+          </li>
+          <li>
+            <a class="menuHead-a menuActive" href="/public/pages/chat.html"
+              >Chat</a
+            >
+          </li>
+        </ul>
+      </nav>
+
+      <div class="box-right">
+        <a href="" class="downloadToggle"
+          ><ion-icon name="download"></ion-icon>Instale Dragon!</a
+        >
+
+        <button id="InboxToggle" class="inbox" title="Inbox">
+          <ion-icon name="mail"></ion-icon>
+        </button>
+
+        <div class="userMenu">
+          <div class="userToggle">
+            <span id="username"></span>
+            <ion-icon name="chevron-down-outline"></ion-icon>
+          </div>
+          <ul class="userDropdown">
+            <li><a href="/public/pages/profile.html">Meu perfil</a></li>
+            <li>
+              <a href=""
+                >Detalhes da conta: <span class="blue">jej3zin</span></a
+              >
+            </li>
+            <li class="setLang">Alterar idioma</li>
+            <li class="danger">Finalizar sessão...</li>
+          </ul>
+        </div>
+
+        <a
+          id="profileToggle"
+          class="toggleProfile"
+          href="/public/pages/profile.html"
+          title="Perfil"
+        >
+          <img id="userAvatar" src="" alt="Avatar" />
+        </a>
+      </div>
+    </header>
+
+    <main class="main">
+      <section class="wrapperProfile">
+        <header class="wrapProHead">
+          <div class="wrapHeadLeft">
+            <img
+              id="userAvatar"
+              src="/public/asset/Images/Avatar.png"
+              alt="Avatar"
+            />
+            <div class="wrapContent">
+              <span id="username" class="username">jej3zin</span>
+              <span id="location">🇧🇷 | Brazil</span>
+              <p id="userBio"></p>
+            </div>
+          </div>
+
+          <div class="wrapHeadRight">
+            <span id="userLevel" class="userLevel"></span>
+            <button class="userEditor">Editar</button>
+          </div>
+        </header>
+
+        <main class="wrapProMain">
+          <div class="wrapMainLeft">
+            <article id="recentAtivity" class="recentAtivity">
+              <div class="rA-title">
+                <h2>Atividades Recentes</h2>
+                <span>24 hora(s) no ultimo mês</span>
+              </div>
+
+              <div id="reviewsContainer"></div>
+            </article>
+          </div>
+
+          <div class="wrapMainRight">
+            <span id="userStatus"></span>
+            <ul class="user-ul">
+              <li><strong>Jogos:</strong> <span id="userGames"></span></li>
+              <li><strong>Guias:</strong> <span id="userGuides"></span></li>
+              <li><strong>Artes:</strong> <span id="userArt"></span></li>
+              <li><strong>Amigos:</strong> <span id="userFriends"></span></li>
+              <li>
+                <strong>Análises:</strong> <span id="userReviewCount"></span>
+              </li>
+            </ul>
+          </div>
+        </main>
+      </section>
+    </main>
+
+    <footer class="dragonFooter">
+      <div class="footerTop">
+        <a href="/index.html" class="footerLogo">
+          <img
+            src="/public/asset/Images/Logotipo-Darkdragon.png"
+            alt="Dark Dragon Logo"
+          />
+        </a>
+
+        <div class="footerLinks">
+          <div>
+            <h4>Plataforma</h4>
+            <ul>
+              <li><a href="/index.html">Loja</a></li>
+              <li>
+                <a href="/public/pages/community/community.html">Comunidade</a>
+              </li>
+              <li><a href="/public/pages/chat.html">Chat</a></li>
+              <li><a href="#">Labs</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Suporte</h4>
+            <ul>
+              <li><a href="#">Central de ajuda</a></li>
+              <li><a href="#">Status do servidor</a></li>
+              <li><a href="#">Reportar problema</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4>Empresa</h4>
+            <ul>
+              <li><a href="#">Sobre</a></li>
+              <li><a href="#">Carreiras</a></li>
+              <li><a href="#">Termos de uso</a></li>
+              <li><a href="#">Privacidade</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footerBottom">
+        <div class="footerSocials">
+          <a href="#"><ion-icon name="logo-discord"></ion-icon></a>
+          <a href="#"><ion-icon name="logo-twitter"></ion-icon></a>
+          <a href="#"><ion-icon name="logo-youtube"></ion-icon></a>
+          <a href="#"><ion-icon name="logo-twitch"></ion-icon></a>
+        </div>
+
+        <p>&copy; 2025 DARK DRAGON. Todos os direitos reservados.</p>
+      </div>
+    </footer>
+
+    <script type="module" src="/public/src/profile.js"></script>
+    <script type="module" src="/public/src/app.js"></script>
+    <script src="/public/src/index.js"></script>
+  </body>
+</html>
